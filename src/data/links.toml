@@ -31,6 +31,10 @@ text = 'Remote start in closed garage: Dangerous?'
 href = 'https://www.adobe.com/products/audition.html'
 text = 'Adobe Audition'
 
+[advice-wanted]
+href = 'https://www.advicewanted.dev/'
+text = 'Advice Wanted'
+
 [alibaba-cloud]
 href = 'https://www.alibabacloud.com/en'
 text = 'Alibaba Cloud'
