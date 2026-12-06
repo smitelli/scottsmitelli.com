@@ -1,0 +1,30 @@
+svg#circle g {
+    fill: none;
+    stroke: none;
+    stroke-linecap: round;
+    stroke-width: 1px;
+    font-family: var(--sans-font);
+    font-size: 1rem;
+}
+
+svg#circle .outline {
+    stroke: red;
+}
+
+svg#circle .chord {
+    fill: red;
+    dominant-baseline: central;
+    text-anchor: middle;
+}
+
+svg#circle .highlight {
+    fill: green;
+    opacity: 0.3;
+}
+
+svg#circle .clicky {
+    fill: yellow;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
