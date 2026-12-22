@@ -63,16 +63,16 @@ text = 'Apple ID'
 href = 'https://iforgot.apple.com/'
 text = 'Recover Your Apple ID'
 
-[apple-quicktime-731-tiger]
-href = 'https://www.apple.com/support/downloads/quicktime731fortiger.html'
-dead = true
-
 [apple-quicktime-731-leopard]
 href = 'https://www.apple.com/support/downloads/quicktime731forleopard.html'
 dead = true
 
 [apple-quicktime-731-panther]
 href = 'https://www.apple.com/support/downloads/quicktime731forpanther.html'
+dead = true
+
+[apple-quicktime-731-tiger]
+href = 'https://www.apple.com/support/downloads/quicktime731fortiger.html'
 dead = true
 
 [apple-support]
@@ -107,13 +107,13 @@ text = 'Summary of the Amazon S3 Service Disruption in the Northern Virginia (US
 href = 'https://web.archive.org/web/20151205062358/http://bofh.ntk.net/BOFH/index.php'
 text = 'Bastard Operator from Hell - Official Archive'
 
-[bbc-amazon-stops-selling-dash-buttons]
-href = 'https://www.bbc.com/news/technology-47416440'
-text = 'Amazon stops selling Dash buttons'
-
 [bbc-ai-resorts-to-blackmail]
 href = 'https://www.bbc.com/news/articles/cpqeng9d20go'
 text = 'AI system resorts to blackmail if told it will be removed'
+
+[bbc-amazon-stops-selling-dash-buttons]
+href = 'https://www.bbc.com/news/technology-47416440'
+text = 'Amazon stops selling Dash buttons'
 
 [beautifulsoup]
 href = 'https://www.crummy.com/software/BeautifulSoup/'
@@ -210,6 +210,10 @@ text = 'smitelli/cosmodoc'
 [cosmore-source]
 href = 'https://github.com/smitelli/cosmore'
 text = 'smitelli/cosmore'
+
+[cplusplus-strstr]
+href = 'https://cplusplus.com/reference/cstring/strstr/'
+text = 'strstr()'
 
 [cppreference-embed]
 href = 'https://en.cppreference.com/c/preprocessor/embed'
@@ -323,14 +327,6 @@ text = 'Gigatron - TTL microcomputer'
 href = 'https://gist.github.com/smitelli/8b5602cea0be3830c6f80802b3c4ff5c'
 text = 'ti250tool.py'
 
-[imperialviolet-applebug]
-href = 'https://www.imperialviolet.org/2014/02/22/applebug.html'
-text = "ImperialViolet - Apple's SSL/TLS bug"
-
-[internetbestsecrets-google-calendar-event-images]
-href = 'http://www.internetbestsecrets.com/2019/09/google-calendar-event-images.html'
-text = 'Google Calendar event images'
-
 [godbolt]
 href = 'https://godbolt.org/'
 text = 'Compiler Explorer'
@@ -411,9 +407,17 @@ text = 'Paul D. Calder - IMDb'
 href = 'https://www.imdb.com/name/nm2736773/'
 text = 'Scott Smitelli - IMDb'
 
+[imperialviolet-applebug]
+href = 'https://www.imperialviolet.org/2014/02/22/applebug.html'
+text = "ImperialViolet - Apple's SSL/TLS bug"
+
 [instamapper]
 href = 'https://web.archive.org/web/20090611111803/http://www.instamapper.com/iphone'
 text= 'InstaMapper'
+
+[internetbestsecrets-google-calendar-event-images]
+href = 'http://www.internetbestsecrets.com/2019/09/google-calendar-event-images.html'
+text = 'Google Calendar event images'
 
 [internetstapler]
 href = 'https://internetstapler.com/'
@@ -447,13 +451,13 @@ text = 'Population-adjusted national rankings in the Olympics'
 href = 'https://keepass.info/'
 text = 'KeePass Password Safe'
 
-[kernel-org]
-href = 'https://kernel.org/'
-text = 'The Linux Kernel Archives'
-
 [kernel-docs-remove-assisted-by]
 href = 'https://lore.kernel.org/lkml/CAHk-=whTs09_ozN+e09GU68N1wPP56MUzDjrg9rnKxQUa0A_4Q@mail.gmail.com/'
 text = 'Re: [PATCH] docs: remove Assisted-by references - Linus Torvalds'
+
+[kernel-org]
+href = 'https://kernel.org/'
+text = 'The Linux Kernel Archives'
 
 [knowyourmeme-we-have-food-at-home]
 href = 'https://knowyourmeme.com/memes/we-have-food-at-home'
@@ -673,14 +677,6 @@ text = 'Reproducible Builds'
 href = 'https://web.archive.org/web/20170825000156/http://revenews.com/search-engine-marketing/goog-to-outsource-youtube-filtering-to-audiblemagic/'
 text = 'GOOG to Outsource YouTube Filtering to AudibleMagic'
 
-[rfc867]
-href = 'https://www.rfc-editor.org/rfc/rfc867.html'
-text = 'RFC 867'
-
-[rfc868]
-href = 'https://www.rfc-editor.org/rfc/rfc868.html'
-text = 'RFC 868'
-
 [rfc4330]
 href = 'https://www.rfc-editor.org/rfc/rfc4330.html'
 text = 'RFC 4330'
@@ -692,6 +688,14 @@ text = 'RFC 4330, SNTP Client Operations'
 [rfc6474]
 href = 'https://www.rfc-editor.org/rfc/rfc6474.html'
 text = 'RFC 6474'
+
+[rfc867]
+href = 'https://www.rfc-editor.org/rfc/rfc867.html'
+text = 'RFC 867'
+
+[rfc868]
+href = 'https://www.rfc-editor.org/rfc/rfc868.html'
+text = 'RFC 868'
 
 [robrhinehart-how-i-gave-up-alternating-current]
 href = 'https://web.archive.org/web/20151211222101/http://robrhinehart.com/?p=1331'
@@ -793,23 +797,19 @@ text = 'STIHL Chain Saw Safety Manual'
 href = 'https://www.gnu.org/software/stow/'
 text = 'GNU Stow'
 
-[synthesia]
-href = 'https://synthesiagame.com/'
-text = 'Synthesia'
-
-[cplusplus-strstr]
-href = 'https://cplusplus.com/reference/cstring/strstr/'
-text = 'strstr()'
-
 [subway-nutrition]
 href = 'https://www.subway.com/en-us/-/media/northamerica/usa/nutrition/nutritiondocuments/2026/us_nutrition_en_1-2026.pdf'
 text = 'Subway U.S. Nutrition Information'
 
-[tco-before]
-href = 'https://t.co/o5DFjS0SDq'
+[synthesia]
+href = 'https://synthesiagame.com/'
+text = 'Synthesia'
 
 [tco-after]
 href = 'https://scottsmitelli.com/'
+
+[tco-before]
+href = 'https://t.co/o5DFjS0SDq'
 
 [technologyreview-large-language-models-amazing-but-nobody-knows-why]
 href = 'https://www.technologyreview.com/2024/03/04/1089403/large-language-models-amazing-but-nobody-knows-why/'
@@ -875,8 +875,8 @@ text = 'smitelli/twitstash'
 href = 'https://developer.twitter.com/en/docs/twitter-api/v1/tweets/timelines/api-reference/get-statuses-user_timeline'
 text = 'GET statuses/user_timeline'
 
-# It will be a cold day in Hell when I change these to "ex" or whatever it's called now.
 [twitter-engrishsmitelli]
+# It will be a cold day in Hell when I change these to "ex" or whatever it's called now.
 href = 'https://twitter.com/engrishsmitelli'
 text = '@engrishsmitelli'
 
@@ -884,13 +884,13 @@ text = '@engrishsmitelli'
 href = 'https://twitter.com/horse_ebooks'
 text = '@horse_ebooks'
 
-[twitter-sort-of-face]
-href = 'https://twitter.com/sort_of_face'
-text = '@sort_of_face'
-
 [twitter-smitelli]
 href = 'https://twitter.com/smitelli'
 text = '@smitelli'
+
+[twitter-sort-of-face]
+href = 'https://twitter.com/sort_of_face'
+text = '@sort_of_face'
 
 [uni-trend-uti120p]
 href = 'https://thermal.uni-trend.com/product/uti120p/'
@@ -1076,10 +1076,6 @@ text = 'Mr. Ouch'
 href = 'https://en.wikipedia.org/wiki/Off-by-one_error'
 text = 'Off-by-one error'
 
-[wiki-ray-casting]
-href = 'https://en.wikipedia.org/wiki/Ray_casting'
-text = 'Ray Casting'
-
 [wiki-rally-cap]
 href = 'https://en.wikipedia.org/wiki/Rally_cap'
 text = 'Rally cap'
@@ -1087,6 +1083,10 @@ text = 'Rally cap'
 [wiki-random-access-memories]
 href = 'https://en.wikipedia.org/wiki/Random_Access_Memories'
 text = 'Random Access Memories'
+
+[wiki-ray-casting]
+href = 'https://en.wikipedia.org/wiki/Ray_casting'
+text = 'Ray Casting'
 
 [wiki-ricky-kasso]
 href = 'https://en.wikipedia.org/wiki/Ricky_Kasso'
@@ -1160,6 +1160,10 @@ text = 'vCard'
 href = 'https://en.wikipedia.org/wiki/Walk_the_Dinosaur'
 text = 'Walk the Dinosaur'
 
+[wiki-whose-line-season-21]
+href = 'https://en.wikipedia.org/wiki/List_of_Whose_Line_Is_It_Anyway%3F_(American_TV_series)_episodes#Season_21_(2024)'
+text = 'List of Whose Line Is It Anyway? (American TV series) episodes, Season 21'
+
 [wiki-windows-1252]
 href = 'https://en.wikipedia.org/wiki/Windows-1252'
 text = 'Windows-1252'
@@ -1167,10 +1171,6 @@ text = 'Windows-1252'
 [wiki-wizard-software]
 href = 'https://en.wikipedia.org/wiki/Wizard_(software)'
 text = 'Wizard (software)'
-
-[wiki-whose-line-season-21]
-href = 'https://en.wikipedia.org/wiki/List_of_Whose_Line_Is_It_Anyway%3F_(American_TV_series)_episodes#Season_21_(2024)'
-text = 'List of Whose Line Is It Anyway? (American TV series) episodes, Season 21'
 
 [wiki-wolfenstein-3d]
 href = 'https://en.wikipedia.org/wiki/Wolfenstein_3D'
@@ -1225,6 +1225,10 @@ text = 'YouTube'
 href = 'https://www.youtube.com/watch?v=u8C1w6bPSTM'
 text = 'And So It Goes'
 
+[youtube-baby-dont-forget-my-number]
+href = 'https://www.youtube.com/watch?v=vQhcLCd2MCg'
+text = "Milli Vanilli - Baby Don't Forget My Number (Official Video)"
+
 [youtube-chainsaw-hedge-trimming]
 href = 'https://www.youtube.com/watch?v=gO9M90fdZDA'
 text = 'chainsaw hedge trimming hootenanny'
@@ -1237,13 +1241,13 @@ text = 'Coca Cola (2004) Television Commercial - Summer Skateboarding'
 href = 'https://www.youtube.com/watch?v=AEBld6I_AKs'
 text = 'Code Monkey'
 
-[youtube-diner-wink]
-href = 'https://www.youtube.com/watch?v=8Inf1Yz_fgk'
-text = "'Diner Wink' Full Sketch - I Think You Should Leave Season 2"
-
 [youtube-dgx-b200-startup]
 href = 'https://www.youtube.com/watch?v=7BtNBv9JK6c'
 text = 'DGX B200 Startup'
+
+[youtube-diner-wink]
+href = 'https://www.youtube.com/watch?v=8Inf1Yz_fgk'
+text = "'Diner Wink' Full Sketch - I Think You Should Leave Season 2"
 
 [youtube-excelent-grass-cutting]
 href = 'https://www.youtube.com/watch?v=H8SsTBZCL_M'
@@ -1252,6 +1256,10 @@ text = 'Excelent grass cutting'
 [youtube-falsehoods-programmers-believe-about-reality]
 href = 'https://www.youtube.com/watch?v=GBHGHrlRlKs'
 text = '"Falsehoods Programmers Believe About Reality" - Lilly Ryan (PyCon AU 2025)'
+
+[youtube-girl-you-know-its-true]
+href = 'https://www.youtube.com/watch?v=IJk66tLOTL4'
+text = "Milli Vanilli - Girl You Know It's True (Official Video)"
 
 [youtube-ive-seen-everything]
 href = 'https://www.youtube.com/watch?v=Cug6O1-wpMc'
@@ -1265,21 +1273,13 @@ text = 'Judge Judy Intro 2004-2008'
 href = 'https://www.youtube.com/watch?v=ybJ6fS7ruuo'
 text = 'Kars4kids Jingle'
 
-[youtube-mannheim-steamroller-synthesia]
-href = 'https://www.youtube.com/watch?v=6Yw84GhGWfY'
-text = 'Deck the Halls - Mannheim Steamroller - Transcription Synthesia'
-
-[youtube-baby-dont-forget-my-number]
-href = 'https://www.youtube.com/watch?v=vQhcLCd2MCg'
-text = "Milli Vanilli - Baby Don't Forget My Number (Official Video)"
-
-[youtube-girl-you-know-its-true]
-href = 'https://www.youtube.com/watch?v=IJk66tLOTL4'
-text = "Milli Vanilli - Girl You Know It's True (Official Video)"
-
 [youtube-lgtm]
 href = 'https://www.youtube.com/watch?v=3TNpOD6bov8'
 text = 'LGTM (Looks Good to Me) - Claude Opus 5.5 music video'
+
+[youtube-mannheim-steamroller-synthesia]
+href = 'https://www.youtube.com/watch?v=6Yw84GhGWfY'
+text = 'Deck the Halls - Mannheim Steamroller - Transcription Synthesia'
 
 [youtube-mr-show-acting-is-easy]
 href = 'https://www.youtube.com/watch?v=8O6smlN62qI'
