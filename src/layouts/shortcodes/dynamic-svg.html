@@ -1,0 +1,34 @@
+{{/*
+    Renders an SVG element with a placeholder rectangle and a short message
+    indicating that JavaScript is required to make the feature work.
+
+    This is meant to be cleared completely via e.g.
+
+        document.getElementById(YOUR_ID).replaceChildren();
+
+    and the content replaced with dynamically generated elements. The site
+    performs no styling to anything inside here by default.
+
+    Named parameters:
+        id (optional): The HTML `id` for styling/scripting purposes.
+        width (optional): Width of the canvas in pixels, defaults to 1600.
+        height (optional): Height of the canvas in pixels, defaults to 800.
+*/}}
+
+{{- $id := .Get "id" }}
+{{- $width := .Get "width" | default 1600 }}
+{{- $height := .Get "height" | default 800 }}
+
+{{- "" }}<svg {{ with $id }}id="{{ . }}"{{ end }} viewBox="0 0 {{ $width }} {{ $height }}">
+    {{- "" }}<rect width="{{ $width }}" height="{{ $height }}" fill="var(--mid-color)" />
+    {{- "" }}<text
+        x="{{ div $width 2 }}"
+        y="{{ div $height 2 }}"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        font-size="{{ div $width 35 }}"
+        font-family="var(--sans-font)"
+        fill="var(--fg-color)">
+        {{- "JavaScript is required to display this dynamic content." }}
+    {{- "" }}</text>
+{{- "" }}</svg>{{ "" -}}

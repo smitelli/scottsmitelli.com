@@ -1,0 +1,81 @@
+#circle .circle-container { transform: translate(330px, 330px); }
+#circle .key-indicator { transform: translate(670px, 330px); }
+#circle .lyrics-container { transform: translate(840px, -15px); }
+#circle .button.back { transform: translate(936px, 595px); }
+#circle .button.forward { transform: translate(1280px, 595px); }
+
+#circle {
+    --active-color: #aeb;
+    fill: none;
+    stroke: none;
+    user-select: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    #circle {
+        --active-color: #152;
+    }
+}
+
+#circle text {
+    font-family: var(--sans-font);
+    font-weight: bold;
+    fill: var(--fg-color);
+}
+
+#circle .circle-container .sector {
+    stroke: var(--bg-color);
+    fill: var(--mid-color);
+}
+
+#circle .circle-container .active {
+    fill: var(--active-color);
+}
+
+#circle .circle-container .key-overlay {
+    fill: color-mix(in srgb, var(--bg-color) 66.7%, transparent);
+}
+
+#circle .circle-container text {
+    dominant-baseline: central;
+    text-anchor: middle;
+}
+
+#circle .circle-container text.degree {
+    fill: var(--mid-fg-color);
+    font-weight: normal;
+}
+
+#circle .key-indicator path {
+    fill: var(--fg-color);
+    stroke: var(--fg-color);
+    stroke-width: 2px;
+}
+
+#circle .key-indicator text {
+    dominant-baseline: middle;
+}
+
+#circle .lyrics-container text {
+    dominant-baseline: alphabetic;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+#circle .lyrics-container .highlight {
+    fill: var(--active-color);
+}
+
+#circle .button {
+    cursor: pointer;
+}
+
+#circle .button rect {
+    fill: var(--mid-fg-color);
+}
+
+#circle .button path {
+    fill: var(--bg-color);
+    stroke: var(--bg-color);
+    stroke-width: 8px;
+}

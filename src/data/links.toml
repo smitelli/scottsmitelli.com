@@ -115,6 +115,18 @@ text = 'AI system resorts to blackmail if told it will be removed'
 href = 'https://www.bbc.com/news/technology-47416440'
 text = 'Amazon stops selling Dash buttons'
 
+[beatlesbible-electronic-sound]
+href = 'https://www.beatlesbible.com/1968/11/12/george-harrison-bernie-krause-electronic-sound/'
+text = 'Recording: Electronic Sound by George Harrison - The Beatles Bible'
+
+[beatlesbible-happy-xmas-war-is-over]
+href = 'https://www.beatlesbible.com/people/john-lennon/songs/happy-xmas-war-is-over/'
+text = 'Happy Xmas (War Is Over) - The Beatles Bible'
+
+[beatlesbible-happy-xmas-war-is-over-2]
+href = 'https://www.beatlesbible.com/people/john-lennon/songs/happy-xmas-war-is-over/2/'
+text = 'Happy Xmas (War Is Over) - In the studio - The Beatles Bible'
+
 [beautifulsoup]
 href = 'https://www.crummy.com/software/BeautifulSoup/'
 text = 'Beautiful Soup'
@@ -122,6 +134,10 @@ text = 'Beautiful Soup'
 [benjoffe-fast-floordiv]
 href = 'https://www.benjoffe.com/fast-floordiv'
 text = 'Ben Joffe - A faster way to compute signed 64-bit floor division by constants'
+
+[biography-john-lennon-imagine]
+href = 'https://www.biography.com/musicians/john-lennon-imagine-song-facts'
+text = "The Legacy of John Lennon's Song \"Imagine\""
 
 [bloomberg-anguilla-domain-name]
 href = 'https://www.bloomberg.com/news/articles/2023-08-31/ai-startups-create-digital-demand-for-anguilla-s-website-domain-name'
@@ -239,6 +255,10 @@ text = 'Linux Kernel TLS Handling DoS Flaw'
 href = 'https://cyncsupport.gelighting.com/s/article/end-of-support?language=en_US'
 text = 'End of Support: Discontinued Cync Devices'
 
+[dailymotion-chuck-berry-john-lennon-memphis]
+href = 'https://www.dailymotion.com/video/x1k97l'
+text = 'Chuck Berry & John Lennon - Memphis'
+
 [darioamodei-machines-of-loving-grace]
 href = 'https://darioamodei.com/essay/machines-of-loving-grace'
 text = 'Machines of Loving Grace'
@@ -331,6 +351,10 @@ text = 'ti250tool.py'
 href = 'https://godbolt.org/'
 text = 'Compiler Explorer'
 
+[goldradio-yoko-ono-screaming]
+href = 'https://www.goldradio.com/artists/john-lennon/chuck-berry-yoko-ono-screaming-video/'
+text = "Remembering when Yoko Ono's screaming shocked Chuck Berry during John Lennon live TV duet"
+
 [google-contacts]
 href = 'https://contacts.google.com/'
 text = 'Google Contacts'
@@ -387,6 +411,10 @@ text = 'Hugo Shortcodes - figure'
 href = 'https://www.ibm.com/watson'
 text = 'IBM Watson'
 
+[imaginejohnyoko-happy-xmas-war-is-over]
+href = 'https://imaginejohnyoko.com/behind-the-music-happy-xmas-war-is-over/'
+text = 'behind the music: happy xmas (war is over)'
+
 [imdb-2001-space-odyssey-pod-bay-doors-quote]
 href = 'https://www.imdb.com/title/tt0062622/quotes/?item=qt0396921'
 text = 'Open the pod bay doors, HAL'
@@ -442,6 +470,10 @@ text = 'Hyphen, minus, en-dash, and em-dash: difference and usage in English'
 [jim-young]
 href = 'https://web.archive.org/web/20170319212321/http://www.youngandablemusic.com/jyh.html'
 text = 'Jim Young'
+
+[johnlennon-happy-xmas-war-is-over]
+href = 'https://www.johnlennon.com/music/singles/happy-xmas-war-is-over/'
+text = 'Happy Xmas (War Is Over) - johnlennon.com'
 
 [josa-population-adjusted-olympics-rankings]
 href = 'https://content.iospress.com/articles/journal-of-sports-analytics/jsa240874'
@@ -537,6 +569,10 @@ text = 'Markdown Extended Syntax'
 href = 'https://www.mathjax.org/'
 text = 'MathJax'
 
+[medium-a-statistical-companion-to-the-vietnam-war]
+href = 'https://medium.com/@PollsAndVotes/a-statistical-companion-to-the-vietnam-war-7353f1b8abf5'
+text = 'A Statistical Companion to "The Vietnam War"'
+
 [medium-failing-forward-amazon-fire-phone]
 href = 'https://medium.com/@lotus.lin/failing-forward-amazon-fire-phone-f88c98c08156'
 text = "Fire Phone: The Rise and Fall of Amazon's Smartphone Dream"
@@ -576,6 +612,10 @@ text = 'Horse_ebooks Is Human After All'
 [nginx]
 href = 'https://nginx.org/en/'
 text = 'nginx'
+
+[nickzaino-damn-the-torpedoes]
+href = 'https://nickzaino.com/departmentoftangents/2016/03/18/perfect-albums-tom-petty-and-the-heartbreakers-damn-the-torpedoes/'
+text = 'PERFECT ALBUMS: Tom Petty and the Heartbreakers Damn the Torpedoes - The Department of Tangents'
 
 [node-lru-cache-source]
 href = 'https://github.com/isaacs/node-lru-cache'
@@ -757,6 +797,10 @@ text = 'AI fatigue is real and nobody talks about it'
 href = 'https://repository.uclawsf.edu/cgi/viewcontent.cgi?article=1248&context=hastings_business_law_journal'
 text = 'Justin Silverberg, Google, I Mean Big Brother, is Always Listening'
 
+[sonymusic-a-christmas-gift-for-you]
+href = 'https://vinyl.sonymusic.com/products/various-artists-a-christmas-gift-for-you-from-phil-spector-lp'
+text = 'Various Artists - A Christmas Gift For You From Phil Spector LP'
+
 [sort-of-face-source]
 href = 'https://github.com/smitelli/sort_of_face'
 text = 'smitelli/sort_of_face'
@@ -772,6 +816,18 @@ text = 'Breaking Rust - Photograph'
 [spotify-fake-fixation]
 href = 'https://open.spotify.com/playlist/6sGFwYRBPwVTrPAvKptjQj?si=gNjSK3fYRsevE96LQHN7wA'
 text = 'Spotify - The Fake Fixation'
+
+[spotify-john-lennon-happy-xmas-war-is-over]
+href = 'https://open.spotify.com/track/3XFFZgYgqOgPTDH1B7Q0KR'
+text = 'Happy Xmas (War Is Over) - Ultimate Mix'
+
+[spotify-top-imagine]
+href = 'https://spotify-top.com/song/imagine-remastered-john-lennon'
+text = 'Imagine - Remastered by John Lennon - Spotify Top'
+
+[ssa-actuarial-life-table]
+href = 'https://www.ssa.gov/oact/STATS/table4c6.html'
+text = 'Actuarial Life Table - ssa.gov'
 
 [stack-overflow-import-source]
 href = 'https://github.com/drathier/stack-overflow-import'
@@ -818,6 +874,10 @@ text = 'Large language models can do jaw-dropping things. But nobody knows exact
 [thebuild-web-scale]
 href = 'https://thebuild.com/blog/2010/10/27/things-i-do-not-understand-web-scale/'
 text = 'Things I Do Not Understand: "Web-Scale."'
+
+[theguardian-john-lennon-christmas-rocks]
+href = 'https://www.theguardian.com/music/musicblog/2011/dec/13/john-lennon-christmas-rocks-backpages'
+text = "John Lennon: 'I was sick of White Christmas' - a classic interview from the vaults by Richard Williams"
 
 [theregister-sergey-brin-threatening-ai]
 href = 'https://www.theregister.com/2025/05/28/google_brin_suggests_threatening_ai/'
@@ -892,6 +952,10 @@ text = '@smitelli'
 href = 'https://twitter.com/sort_of_face'
 text = '@sort_of_face'
 
+[ultimateclassicrock-john-lennon-deportation]
+href = 'https://ultimateclassicrock.com/john-lennon-deportation-order/'
+text = 'When John Lennon Was Ordered to Leave U.S. by Immigration Authorities'
+
 [uni-trend-uti120p]
 href = 'https://thermal.uni-trend.com/product/uti120p/'
 text = 'UTi120P - UNI-T Thermal Imaging'
@@ -927,6 +991,10 @@ text = '2024 Summer Olympics - Participating National Olympic Committees'
 [wiki-acoustic-fingerprint]
 href = 'https://en.wikipedia.org/wiki/Acoustic_fingerprint'
 text = 'Acoustic fingerprint'
+
+[wiki-beatles-christmas-records]
+href = "https://en.wikipedia.org/wiki/The_Beatles'_Christmas_records"
+text = "The Beatles' Christmas records"
 
 [wiki-bender-should-not-be-allowed-on-tv]
 href = 'https://en.wikipedia.org/wiki/Bender_Should_Not_Be_Allowed_on_TV'
@@ -1060,6 +1128,10 @@ text = 'Infinite monkey theorem'
 href = 'https://en.wikipedia.org/wiki/Kenneth_Parcell'
 text = 'Kenneth Parcell'
 
+[wiki-lists-of-wars-by-date]
+href = 'https://en.wikipedia.org/wiki/Category:Lists_of_wars_by_date'
+text = 'Lists of wars by date'
+
 [wiki-marissa-mayer]
 href = 'https://en.wikipedia.org/wiki/Marissa_Mayer'
 text = 'Marissa Mayer'
@@ -1180,6 +1252,10 @@ text = 'Wolfenstein 3D'
 href = 'https://en.wikipedia.org/wiki/X10_(industry_standard)'
 text = 'X10 (industry standard)'
 
+[wiki-xmas]
+href = 'https://en.wikipedia.org/wiki/Xmas'
+text = 'Xmas'
+
 [wikidata]
 href = 'https://www.wikidata.org/'
 text = 'Wikidata'
@@ -1241,6 +1317,10 @@ text = 'Coca Cola (2004) Television Commercial - Summer Skateboarding'
 href = 'https://www.youtube.com/watch?v=AEBld6I_AKs'
 text = 'Code Monkey'
 
+[youtube-deconstructing-happy-xmas-war-is-over-bass]
+href = 'https://www.youtube.com/watch?v=teUNc1J1hD4&t=566s'
+text = 'Deconstructing Happy Xmas (War Is Over) - John Lennon [Isolated Tracks] @ 9m26s'
+
 [youtube-dgx-b200-startup]
 href = 'https://www.youtube.com/watch?v=7BtNBv9JK6c'
 text = 'DGX B200 Startup'
@@ -1260,6 +1340,10 @@ text = '"Falsehoods Programmers Believe About Reality" - Lilly Ryan (PyCon AU 20
 [youtube-girl-you-know-its-true]
 href = 'https://www.youtube.com/watch?v=IJk66tLOTL4'
 text = "Milli Vanilli - Girl You Know It's True (Official Video)"
+
+[youtube-gta-6-trailer-1]
+href = 'https://www.youtube.com/watch?v=QdBZY2fkU-0'
+text = 'Grand Theft Auto VI Trailer 1'
 
 [youtube-ive-seen-everything]
 href = 'https://www.youtube.com/watch?v=Cug6O1-wpMc'
