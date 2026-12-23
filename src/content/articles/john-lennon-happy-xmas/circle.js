@@ -61,10 +61,10 @@
     const sectorActivateFns = [];
     let currentBar = 1;  // skip initial "So this is..."
     let currentKey = 0;
-    let ts1 = null;
-    let ts2 = null;
-    let theta1 = null;
-    let theta2 = null;
+    let rotateTs1 = null;
+    let rotateTs2 = null;
+    let rotateTheta1 = null;
+    let rotateTheta2 = null;
 
     function barBefore(b) {
         b--;
@@ -86,12 +86,12 @@
         return `${noteSet[theta]}${isMajor ? "" : "m"}`;
     }
 
-    function isElementVisible(element) {
+    function isElementVisible(el) {
+        const rect = el.getBoundingClientRect();
         const vw = window.innerWidth || document.documentElement.clientWidth;
         const vh = window.innerHeight || document.documentElement.clientHeight;
-        const rect = element.getBoundingClientRect();
 
-        return (rect.right >= 0 && rect.bottom >= 0 && rect.left <= vw && rect.top <= vh);
+        return (rect.right >= 0 && rect.bottom >= 0 && rect.left < vw && rect.top < vh);
     }
 
     function makeSvgEl(name, attrs = {}, parent = null) {
@@ -119,9 +119,9 @@
     }
 
     function pol2rect(theta, radius) {
-        const theta_radians = (theta / NUM_NOTES) * Math.PI * 2;
-        const x = radius * Math.cos(theta_radians);
-        const y = radius * Math.sin(theta_radians);
+        const thetaRadians = (theta / NUM_NOTES) * Math.PI * 2;
+        const x = radius * Math.cos(thetaRadians);
+        const y = radius * Math.sin(thetaRadians);
 
         return [x, y];
     }
@@ -201,10 +201,10 @@
 
     function drayKeyIndicator(parent, arrowLen = 30, margin = 5) {
         makeSvgEl("path", {d: arrowPath(arrowLen, 0, 0, 0)}, parent);
-        makeSvgEl("text", {id: "keylabel", x: arrowLen + margin, y: 0}, parent);
+        makeSvgEl("text", {id: "key-label", x: arrowLen + margin, y: 0}, parent);
     }
 
-    function drawLyrics(parent, newline_dy = "3.25em", space_dx = "0.25em") {
+    function drawLyrics(parent, newlineDy = "3.25em", spaceDx = "0.25em") {
         function clickHandler(event) {
             event.stopPropagation();
             currentBar = this.dataset.bar;
@@ -219,9 +219,9 @@
             const attrs = {"data-bar": bar};
             if (needsNewLine) {
                 attrs.x = 0;
-                attrs.dy = newline_dy;
+                attrs.dy = newlineDy;
             } else {
-                attrs.dx = space_dx;
+                attrs.dx = spaceDx;
             }
             const lyricEl = makeSvgEl("tspan", attrs, parent);
             lyricEl.textContent = lyric;
@@ -266,10 +266,10 @@
     }
 
     function activate(pad = 7) {
-        const tspans = document.querySelectorAll(`#lyr tspan[data-bar="${currentBar}"]`);
-        const boxes = document.getElementById("boxes");
+        const tspans = document.querySelectorAll(`#lyrics tspan[data-bar="${currentBar}"]`);
+        const hlContainer = document.getElementById("highlights-container");
 
-        boxes.replaceChildren();
+        hlContainer.replaceChildren();
         tspans.forEach((tspan) => {
             const bbox = getBoundingBox(tspan);
             makeSvgEl("rect", {
@@ -280,7 +280,7 @@
                 rx: pad,
                 ry: pad,
                 class: "highlight"
-            }, boxes);
+            }, hlContainer);
         });
 
         const [key, chord, maj] = BARS[currentBar];
@@ -290,29 +290,29 @@
         }
 
         if (key != currentKey) {
-            theta1 = currentKey;
-            theta2 = key;
+            rotateTheta1 = currentKey;
+            rotateTheta2 = key;
             requestAnimationFrame(rotateCircle);
             currentKey = key;
-            document.getElementById("keylabel").textContent = `Key: ${chordName(key, true)}`;
+            document.getElementById("key-label").textContent = `Key: ${chordName(key, true)}`;
         }
     }
 
     function rotateCircle(ts) {
         let running = true;
 
-        if (ts1 === null) {
-            ts1 = ts;
-            ts2 = ts + ROTATE_DUR_MS;
+        if (rotateTs1 === null) {
+            rotateTs1 = ts;
+            rotateTs2 = ts + ROTATE_DUR_MS;
         }
 
-        const progress = (ts - ts1) / (ts2 - ts1);
-        const dist = Math.abs(theta2 - theta1) * progress;
-        let t = (theta2 > theta1) ? theta1 + dist : theta1 - dist;
+        const progress = (ts - rotateTs1) / (rotateTs2 - rotateTs1);
+        const dist = Math.abs(rotateTheta2 - rotateTheta1) * progress;
+        let t = (rotateTheta2 > rotateTheta1) ? rotateTheta1 + dist : rotateTheta1 - dist;
 
         if (progress >= 1) {
-            t = theta2;
-            ts1 = ts2 = theta1 = theta2 = null;
+            t = rotateTheta2;
+            rotateTs1 = rotateTs2 = rotateTheta1 = rotateTheta2 = null;
             running = false;
         }
 
@@ -328,24 +328,27 @@
 
         function tryInit() {
             if (isElementVisible(svg)) {
-                window.removeEventListener('scroll', tryInit);
+                removeEventListener("scroll", tryInit);
                 svg.replaceChildren();
 
-                const cbx = makeSvgEl("g", {class: "circle-container"}, svg);
-                const keyind = makeSvgEl("g", {class: "key-indicator"}, svg);
-                const rbx = makeSvgEl("g", {class: "lyrics-container"}, svg);
-                makeSvgEl("g", {id: "boxes"}, rbx);
-                const lyr = makeSvgEl("text", {id: "lyr"}, rbx);
+                const circleG = makeSvgEl("g", {class: "circle-container"}, svg);
+                drawCircle(circleG);
 
-                drawCircle(cbx);
-                drayKeyIndicator(keyind);
-                drawLyrics(lyr);
+                const keyG = makeSvgEl("g", {class: "key-indicator"}, svg);
+                drayKeyIndicator(keyG);
+
+                const lyricsG = makeSvgEl("g", {class: "lyrics-container"}, svg);
+                makeSvgEl("g", {id: "highlights-container"}, lyricsG);
+                const lyricsText = makeSvgEl("text", {id: "lyrics"}, lyricsG);
+                drawLyrics(lyricsText);
+
                 drawButtons(svg);
+
                 activate();
             }
         }
 
-        window.addEventListener('scroll', tryInit);
+        addEventListener("scroll", tryInit);
         tryInit();
     });
 })();
