@@ -107,7 +107,8 @@
     }
 
     function getBoundingBox(el) {
-        //return el.getBBox();
+        // https://bugs.webkit.org/show_bug.cgi?id=211282
+        // return el.getBBox();
         const tspPos = el.getStartPositionOfChar(0);
 
         return {
